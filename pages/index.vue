@@ -30,10 +30,6 @@ const store = useSceneStore();
       ></Transition>
       <Transition name="fade" mode="out-in"
         ><KeepAlive
-          ><ProjectContent v-show="store.currentSection === 3" /></KeepAlive
-      ></Transition>
-      <Transition name="fade" mode="out-in"
-        ><KeepAlive
           ><ContactContent v-show="store.currentSection === 4" /></KeepAlive
       ></Transition>
     </div>

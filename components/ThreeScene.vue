@@ -142,8 +142,15 @@ onMounted(() => {
     4000
   );
   const initialCameraPositions = getResponsiveCameraPositions();
-  camera.position.copy(initialCameraPositions[0].position);
-  camera.lookAt(initialCameraPositions[0].target);
+  // Start at whichever section is active (e.g. coming back from a project
+  // page lands on the Project section), not always on Home.
+  const startIndex = Math.min(
+    Math.max(sceneStore.currentSection, 0),
+    initialCameraPositions.length - 1
+  );
+  const startView = initialCameraPositions[startIndex];
+  camera.position.copy(startView.position);
+  camera.lookAt(startView.target);
 
   // create Renderer and bind canvas element
   renderer = new THREE.WebGLRenderer({ canvas: canvas.value, antialias: true });
@@ -166,7 +173,7 @@ onMounted(() => {
   controls.enableRotate = false;
   controls.enableZoom = false;
   controls.enablePan = false;
-  controls.target.copy(initialCameraPositions[0].target);
+  controls.target.copy(startView.target);
   controls.update();
 
   window.addEventListener("keydown", onKeyDown);
@@ -350,7 +357,6 @@ onBeforeUnmount(() => {
   window.removeEventListener("keydown", onKeyDown);
   window.removeEventListener("keyup", onKeyUp);
   window.removeEventListener("mousemove", onMouseMove);
-  window.removeEventListener("wheel", handleScroll);
   renderer.dispose();
 
   scene.clear();

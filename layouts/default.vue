@@ -39,12 +39,9 @@
             </div>
           </li>
           <li>
-            <div
-              class="hover:text-gray-300 transition hover:cursor-pointer"
-              @click="sceneStore.setSection(3)"
-            >
-              Project
-            </div>
+            <NuxtLink to="/work" class="hover:text-gray-300 transition">
+              Work
+            </NuxtLink>
           </li>
           <li>
             <div

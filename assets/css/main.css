@@ -29,3 +29,11 @@
   font-style: normal;
   font-display: swap;
 }
+
+/* Stop images being dragged out or selected (see plugins/protect-images.client.ts) */
+img,
+video {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-touch-callout: none; /* no "Save image" on iOS long-press */
+}

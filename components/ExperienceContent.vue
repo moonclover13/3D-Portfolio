@@ -36,11 +36,6 @@
             <div
               class="px-3 py-1 rounded-md font-sans font-medium text-xs md:text-sm bg-blue-950/60 text-blue-200/90"
             >
-              AI-VR Dental Anamnesis (with MedimediXR)
-            </div>
-            <div
-              class="px-3 py-1 rounded-md font-sans font-medium text-xs md:text-sm bg-blue-950/60 text-blue-200/90"
-            >
               3D Parasitology Atlas (with MedimediXR)
             </div>
           </div>
