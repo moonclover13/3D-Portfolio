@@ -13,7 +13,7 @@
         visible.
         </div>
       <div class="hidden md:block font-normal text-zinc-700/70">
-        Hello, I am Mufliha, a 3D medical illustrator and XR developer from Indonesia,
+        Hello, I am Mufliha, a 3D medical generalist and XR developer from Indonesia,
       </div>
       <div class="hidden md:block font-normal text-zinc-700/70">
         with interest in immersive technology for medical education.
